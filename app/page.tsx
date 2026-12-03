@@ -73,7 +73,7 @@ export default function Home() {
               <div className="research-copy">
                 <p className="paper-meta"><span>2026</span><span className="status">Under review</span></p>
                 <h3 id="pathos-title">PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News</h3>
-                <p className="authors"><strong>Yushan Wei<sup>*</sup></strong>, Yimeng Chen<sup>*</sup>, Jen-tse Huang, and Jürgen Schmidhuber<sup>†</sup></p>
+                <p className="authors"><strong>Yushan Wei</strong>, Yimeng Chen<sup>†</sup>, Jen-tse Huang, and Jürgen Schmidhuber</p>
               </div>
             </article>
             <article className="research-entry" aria-labelledby="litarc-title">
