@@ -71,9 +71,10 @@ export default function Home() {
             <article className="research-entry" aria-labelledby="pathos-title">
               <a className="research-figure" href="/images/pathos-overview.png" target="_blank" rel="noopener noreferrer" aria-label="View the PATHOS paper overview figure"><img src="/images/pathos-overview.png" width="1804" height="968" alt="Study overview: human-written and AI-generated news are compared through emotion dynamics and reader responses" loading="lazy" /></a>
               <div className="research-copy">
-                <p className="paper-meta"><span>2026</span><span className="status">Under review</span></p>
+                <p className="paper-meta"><span>2026</span><span className="status">Preprint · Under review</span></p>
                 <h3 id="pathos-title">PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News</h3>
                 <p className="authors"><strong>Yushan Wei</strong>, Yimeng Chen<sup>†</sup>, Jen-tse Huang, and Jürgen Schmidhuber</p>
+                <div className="entry-links"><Link href="https://arxiv.org/abs/2612.10880">arXiv</Link><Link href="https://pathos-benchmark.github.io/">Project Page</Link><Link href="https://github.com/pathos-benchmark/pathos">Code</Link><Link href="https://huggingface.co/datasets/pathos-benchmark/pathos">Dataset</Link></div>
               </div>
             </article>
             <article className="research-entry" aria-labelledby="litarc-title">
